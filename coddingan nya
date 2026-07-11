@@ -1,0 +1,56 @@
+inventaris = [
+    {
+        "Kode Barang": "A001",
+        "Nama Barang": "Laptop",
+        "Harga": 5000000,
+        "Stok": 10,
+        "Supplier": ["A", "B", "C"],
+        "No Seri": {
+            "Kode": "007",
+            "Pabrik": "AZ"
+        }
+    },
+    {
+        "Kode Barang": "A002",
+        "Nama Barang": "Mouse",
+        "Harga": 150000,
+        "Stok": 20,
+        "Supplier": ["D", "E"],
+        "No Seri": {
+            "Kode": "008",
+            "Pabrik": "Logitech"
+        }
+    },
+    {
+        "Kode Barang": "A003",
+        "Nama Barang": "Keyboard",
+        "Harga": 300000,
+        "Stok": 15,
+        "Supplier": ["F", "G"],
+        "No Seri": {
+            "Kode": "009",
+            "Pabrik": "Razer"
+        }
+    }
+]
+
+
+print("=== DATA INVENTARIS ===")
+
+for barang in inventaris:
+    print("\nKode Barang :", barang["Kode Barang"])
+    print("Nama Barang :", barang["Nama Barang"])
+    print("Harga :", barang["Harga"])
+    print("Stok :", barang["Stok"])
+    print("Supplier :", barang["Supplier"])
+    print("No Seri :", barang["No Seri"])
+
+
+total_harga = 0
+
+for barang in inventaris:
+    total_harga += barang["Harga"]
+
+print("\nTotal Harga Satuan Barang :", total_harga)
+
+
